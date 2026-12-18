@@ -9,7 +9,7 @@ int main(){
     std::getline(std::cin, nombre);
 
     const int screenWidth = 800;
-    const int screenHeight = 450;
+    const int screenHeight = 650;
 
     std::vector<int> numeros_random_x;
     std::vector<int> numeros_random_y;
